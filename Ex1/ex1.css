@@ -1,0 +1,49 @@
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: repeat(4, 1fr);   
+    gap: 10px;
+    padding: 10px;
+    width: 100%;
+    height: 100vh; 
+    background-color: black;
+
+}
+
+.div1,.div2,.div3,.div4,.div5,.div6 {    /*   or can write .parent > div {} */
+    border-radius: 5px;
+    border: 2px solid white;
+    
+}
+
+
+.div1 {
+    grid-column: 1 / span 3;
+    grid-row: 1;
+    background-color: aqua;
+}
+.div2 {
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    background-color: blue;
+}
+.div3 {
+    grid-column: 2;
+    grid-row: 2;
+    background-color: yellow;
+}
+.div4 {
+    grid-column: 3;
+    grid-row: 2;
+    background-color: yellow;
+}
+.div5 {
+    grid-column: 2 / span 2;
+    grid-row: 3; 
+    background-color: green;
+}
+.div6 {
+    grid-column: 1 / span 3;
+    grid-row: 4;
+    background-color: orange;
+}

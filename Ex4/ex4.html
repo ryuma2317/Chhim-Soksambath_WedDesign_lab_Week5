@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="ex4.css" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div class="dashboard-container">
+
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="./pics/LOGOO.png" alt="Site Logo" />
+        <span>PIPELINE</span>
+      </div>
+
+      <nav class="navigation-bar">
+        <a href="#"><i class="ri-dashboard-fill"></i> Dashboard</a>
+        <a href="#"><i class="ri-group-2-fill"></i> Classes</a>
+        <a href="#"><i class="ri-book-3-line"></i> Resource</a>
+        <a href="#"><i class="ri-calendar-2-fill"></i> Learning Plan</a>
+        <a href="#"><i class="ri-message-2-line"></i> Chat</a>
+        <a href="#"><i class="ri-settings-2-fill"></i> Setting</a>
+      </nav>
+
+      <div class="upgrade-section">
+        <p>Upgrade to <strong>PRO</strong> for more resources</p>
+        <button>Upgrade</button>
+      </div>
+    </aside>
+
+    <main class="main">
+
+      <header class="main-header">
+        <h1 class="dashboard-header">Dashboard</h1>
+        <div class="date">30 Nov 2024</div>
+      </header>
+
+      <section class="welcome-bar">
+        <h3>Welcome Back <br />Justin!</h3>
+        <p>You've learned 80% of your goal this week! Keep it up and improve your result!</p>
+      </section>
+
+      <section class="content">
+        <div class="card">
+          <h3>Latest result</h3>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 5 - Technology</span><span>25%</span>
+            </div>
+            <div class="progress-bar"><div class="progress red" style="width: 25%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 3 - Web Design</span><span>50%</span>
+            </div>
+            <div class="progress-bar"><div class="progress blue" style="width: 50%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 1 - Python</span><span>90%</span>
+            </div>
+            <div class="progress-bar"><div class="progress blue" style="width: 90%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 2 - ICT</span><span>90%</span>
+            </div>
+            <div class="progress-bar"><div class="progress blue" style="width: 90%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 4 - Robotics</span><span>70%</span>
+            </div>
+            <div class="progress-bar"><div class="progress blue" style="width: 70%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 7 - Tableau</span><span>50%</span>
+            </div>
+            <div class="progress-bar"><div class="progress blue" style="width: 50%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 6 - SQL</span><span>90%</span>
+            </div>
+            <div class="progress-bar"><div class="progress blue" style="width: 90%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 8 - Statistics</span><span>30%</span>
+            </div>
+            <div class="progress-bar"><div class="progress red" style="width: 30%"></div></div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-bar-text">
+              <span>Unit 9 - Linear Algebra</span><span>30%</span>
+            </div>
+            <div class="progress-bar"><div class="progress red" style="width: 30%"></div></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Time spent on learning</h3>
+          <div class="time-spent-chart">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+          </div>
+          <p class="chart-label">Last Week</p>
+        </div>
+      </section>
+
+      <section class="courses">
+        <h3>Your Courses</h3>
+        <div class="course-badge B2">B2 English Grammar</div>
+        <div class="course-badge B1">B1 Korean Writing</div>
+        <div class="course-badge C1">C1 Chinese Speaking</div>
+      </section>
+    </main>
+
+    <aside class="profile-sidebar">
+
+      <div class="logout-bar">
+        <p>Logout</p>
+        <i class="ri-arrow-right-circle-line"></i>
+      </div>
+
+      <div class="profile">
+        <img src="./pics/Justin BoB.jpg" alt="Profile Picture" />
+        <h2><strong>Justin BoB</strong> <span>Student</span></h2>
+      </div>
+
+      <div class="skill">
+        <div class="label-level">
+          <span class="level-logo"><img src="./pics/Level.png" alt="Level" /></span>
+          <span class="language">English</span>
+          <p>(Master)</p>
+          <img src="./pics/C2-progress.png" alt="Progress" height="15" />
+        </div>
+
+        <div class="label-level">
+          <span class="level-logo"><img src="./pics/Level.png" alt="Level" /></span>
+          <span class="language">Korean</span>
+          <p>(Master)</p>
+          <img src="./pics/C2-progress.png" alt="Progress" height="15" />
+        </div>
+      </div>
+
+      <div class="reminders-sidebar">
+        <h3>Reminders <i class="ri-notification-fill"></i></h3>
+
+        <div class="reminders-items">
+          <p><strong>Eng - Vocabulary Test</strong><br /><span>11 November 2030</span></p>
+        </div>
+
+        <div class="reminders-items">
+          <p><strong>Eng - Grammar Test</strong><br /><span>12 November 2030</span></p>
+        </div>
+
+        <div class="reminders-items">
+          <p><strong>Eng - Speaking Test</strong><br /><span>14 November 2030</span></p>
+        </div>
+
+        <div class="reminders-items">
+          <p><strong>Eng - Writing Test</strong><br /><span>15 November 2030</span></p>
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+</body>
+</html>
